@@ -1,0 +1,635 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Desarrollador Web - Josué Freire</title>
+  <meta content="Desarrollador web especializado en Django, Python y tecnologías frontend. Creación de aplicaciones web escalables, seguras y responsivas. Servicios de desarrollo web freelance." name="description">
+  <meta content="desarrollador web, django, python, html, css, javascript, bootstrap, portfolio, freelance, ambato, ecuador" name="keywords">
+  <meta name="author" content="Josué Freire">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="Spanish">
+  <meta name="revisit-after" content="7 days">
+  <link rel="canonical" href="https://www.josuefreire.dev/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.josuefreire.dev/">
+  <meta property="og:title" content="Josué Freire - Desarrollador Web Django | Portfolio Profesional">
+  <meta property="og:description" content="Desarrollador web especializado en Django, Python y tecnologías frontend. Creación de aplicaciones web escalables, seguras y responsivas. Servicios de desarrollo web freelance.">
+  <meta property="og:image" content="https://www.josuefreire.dev/static/plantilla/assets/img/mifoto.jpeg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://www.josuefreire.dev/">
+  <meta property="twitter:title" content="Josué Freire - Desarrollador Web Django | Portfolio Profesional">
+  <meta property="twitter:description" content="Desarrollador web especializado en Django, Python y tecnologías frontend. Creación de aplicaciones web escalables, seguras y responsivas. Servicios de desarrollo web freelance.">
+  <meta property="twitter:image" content="https://www.josuefreire.dev/static/plantilla/assets/img/mifoto.jpeg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Josué Freire",
+    "jobTitle": "Desarrollador Web",
+    "description": "Desarrollador web especializado en Django, Python y tecnologías frontend. Creación de aplicaciones web escalables, seguras y responsivas.",
+    "url": "https://www.josuefreire.dev/",
+    "image": "https://www.josuefreire.dev/static/plantilla/assets/img/mifoto.jpeg",
+    "sameAs": [
+      "https://www.linkedin.com/in/josuefreire",
+      "https://github.com/josuefreire"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ambato",
+      "addressCountry": "Ecuador"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+593-984-676-398",
+      "email": "josuefreiredev@gmail.com",
+      "contactType": "customer service"
+    },
+    "knowsAbout": [
+      "Django",
+      "Python",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Bootstrap",
+      "Desarrollo Web",
+      "Aplicaciones Web"
+    ]
+  }
+  </script>
+
+  <!-- Favicons -->
+  <link href="{% static 'plantilla/assets/img/favicon.png' %}" rel="icon">
+  <link href="{% static 'plantilla/assets/img/apple-touch-icon.png' %}" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static 'plantilla/assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static 'plantilla/assets/vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+  <link href="{% static 'plantilla/assets/vendor/aos/aos.css" rel="stylesheet' %}">
+  <link href="{% static 'plantilla/assets/vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+  <link href="{% static 'plantilla/assets/vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="{% static 'plantilla/assets/css/main.css' %}" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: iPortfolio
+  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
+  * Updated: Jun 29 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header dark-background d-flex flex-column">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="profile-img">
+      <img src="{% static 'plantilla/assets/img/favicon.png' %}" alt="Foto de perfil de Josué Freire, desarrollador web" class="img-fluid rounded-circle">
+    </div>
+
+    <a href="/inicio" class="logo d-flex align-items-center justify-content-center">
+      <!-- Uncomment the line below if you also wish to use an image logo -->
+      <!-- <img src="assets/img/logo.png" alt=""> -->
+      <h1 class="sitename">Josué Freire</h1>
+    </a>
+
+    <div class="social-links text-center">
+      <!--<a href="#" class="facebook" data-bs-toggle="tooltip" title="Facebook"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="instagram" data-bs-toggle="tooltip" title="Instagram"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="google-plus" data-bs-toggle="tooltip" title="Skype"><i class="bi bi-skype"></i></a>-->
+      <a target="_blank" href="https://github.com/Dapper2002-dev" class="github" data-bs-toggle="tooltip" title="GitHub"><i class="bi bi-github"></i></a>
+      <a target="_blank" href="https://www.linkedin.com/in/josuefreiredev/" class="linkedin" data-bs-toggle="tooltip" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="{% static 'plantilla/assets/cv/HojaDeVida.pdf' %}" download="Josue_Freire_CV.pdf" class="cv" data-bs-toggle="tooltip" title="Descargar CV"><i class="bi bi-file-earmark-pdf"></i></a>
+    </div>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Inicio</a></li>
+        <li><a href="#about"><i class="bi bi-person navicon"></i> Sobre mi</a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resumen</a></li>
+        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Proyectos</a></li>
+        <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Servicios</a></li>
+        <!--<li class="dropdown"><a href="#"><i class="bi bi-menu-button navicon"></i> <span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <ul>
+            <li><a href="#">Dropdown 1</a></li>
+            <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="#">Deep Dropdown 1</a></li>
+                <li><a href="#">Deep Dropdown 2</a></li>
+                <li><a href="#">Deep Dropdown 3</a></li>
+                <li><a href="#">Deep Dropdown 4</a></li>
+                <li><a href="#">Deep Dropdown 5</a></li>
+              </ul>
+            </li>
+            <li><a href="#">Dropdown 2</a></li>
+            <li><a href="#">Dropdown 3</a></li>
+            <li><a href="#">Dropdown 4</a></li>
+          </ul>
+        </li> -->
+        <li><a href="#contact"><i class="bi bi-envelope navicon"></i>Contacto</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <img src="{% static 'plantilla/assets/img/hero.png' %}" alt="Imagen de fondo del hero section mostrando desarrollo web" data-aos="fade-in" class="">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <h1>Josué Freire - Desarrollador Web</h1>
+        <p>Desarrollar de <span class="typed" data-typed-items="Páginas Web, Sitios Web, Landing Pages, Sitios Adminitrativos">Páginas Web</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+        <br>
+        <h6>Correo: estevezjosue047@gmail.com</h6>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Acerca de mi</h2>
+        <p>Soy un desarrollador web especializado en Python y Django, con experiencia construyendo aplicaciones seguras, rápidas y escalables. Me apasiona transformar ideas en soluciones digitales que aporten valor real a empresas y usuarios.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4 justify-content-center">
+          <div class="col-lg-4">
+            <img src="{% static 'plantilla/assets/img/mifoto.jpeg' %}" class="img-fluid" alt="">
+          </div>
+          <div class="col-lg-8 content">
+            <h2>Python/Django &amp; Web Enginer.</h2>
+            <p class="fst-italic py-3">
+              Desarrollador apasionado por crear aplicaciones web escalables, seguras y fáciles de usar.
+            </p>
+            <div class="row">
+              <div class="col-lg-6">
+                <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>www.josuefreire.dev</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Telefono:</strong> <span>0984676398</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Ciudad:</strong> <span>Ambato,Ecuador</span></li>
+                </ul>
+              </div>
+              <div class="col-lg-6">
+                <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Título académico:</strong> <span>Ingeniero en Sistemas</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>estevezjosue047@gmail.com</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Disponible</span></li>
+                </ul>
+              </div>
+            </div>
+            <p class="py-3">
+              Me apasiona construir soluciones prácticas y escalables, siempre siguiendo buenas prácticas de código y diseño responsivo. Con Django como mi principal herramienta en backend y Bootstrap para el frontend, puedo llevar proyectos desde la idea hasta su implementación final. 
+              Actualmente estoy abierto a oportunidades de desarrollo web y proyectos como freelancer o desarrollador remoto.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Skills</h2>
+        <p>Estas son las principales tecnologías que utilizo en el desarrollo web, combinando un backend sólido en Django con un frontend claro y responsivo.</p>
+        </div><!-- End Section Title -->
+
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row skills-content skills-animation">
+
+            <div class="col-lg-6">
+
+            <div class="progress">
+                <span class="skill"><span>HTML</span> <i class="val">95%</i></span>
+                <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+                <span class="skill"><span>CSS</span> <i class="val">90%</i></span>
+                <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+                <span class="skill"><span>JavaScript</span> <i class="val">75%</i></span>
+                <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+            </div><!-- End Skills Item -->
+
+            </div>
+
+            <div class="col-lg-6">
+
+            <div class="progress">
+                <span class="skill"><span>Django</span> <i class="val">85%</i></span>
+                <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+                <span class="skill"><span>Bootstrap</span> <i class="val">80%</i></span>
+                <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+                <span class="skill"><span>Git / GitHub</span> <i class="val">70%</i></span>
+                <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+            </div><!-- End Skills Item -->
+
+            </div>
+
+        </div>
+
+        </div>
+
+    </section><!-- /Skills Section -->
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume section">
+
+  <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+            <h2>Experiencia y Servicios</h2>
+            <p>Soy desarrollador web especializado en Django y tecnologías frontend como HTML, CSS, JavaScript y Bootstrap. Me dedico a crear sitios y aplicaciones modernas, seguras y escalables, adaptadas a las necesidades de cada cliente.</p>
+        </div><!-- End Section Title -->
+
+        <div class="container">
+
+            <div class="row">
+
+            <!-- Resumen Perfil -->
+            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="resume-title">Resumen</h3>
+
+                <div class="resume-item pb-0">
+                <h4>Josué Freire</h4>
+                <p><em>Desarrollador web freelance con experiencia en la creación de aplicaciones y sitios responsivos. Mi enfoque está en construir soluciones prácticas que ayuden a negocios y emprendedores a crecer en el mundo digital.</em></p>
+                <ul>
+                    <li>Ambato, Ecuador · Disponible remoto</li>
+                    <li>+593 984 676 398</li>
+                    <li>josuefreiredev@gmail.com</li>
+                </ul>
+                </div><!-- End Resume Item -->
+
+                <!-- Educación -->
+                <h3 class="resume-title">Educación</h3>
+                <div class="resume-item">
+                <h4>Ingeniería en Sistemas</h4>
+                <h5>2021 - 2025</h5>
+                <p><em>Universidad Técnica de Cotopaxi</em></p>
+                <p>Formación en desarrollo de software, bases de datos y tecnologías web con enfoque en proyectos prácticos.</p>
+                </div><!-- End Resume Item -->
+
+                <div class="resume-item">
+                <h4>Certificaciones / Cursos</h4>
+                <h5>2022 - Actualidad</h5>
+
+                <p>Cursos especializados en Django, desarrollo web con HTML/CSS, JavaScript y frameworks frontend.</p>
+                </div><!-- End Resume Item -->
+
+            </div>
+
+            <!-- Experiencia Profesional -->
+            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                <h3 class="resume-title">Experiencia Profesional</h3>
+                <div class="resume-item">
+                <h4>Desarrollador Web Freelance</h4>
+                <h5>2021 - Actualidad</h5>
+                <p><em>Proyectos para clientes independientes</em></p>
+                <ul>
+                    <li>Desarrollo de aplicaciones web con Django y bases de datos PostgreSQL/MySQL.</li>
+                    <li>Implementación de sitios responsivos usando HTML, CSS, JavaScript y Bootstrap.</li>
+                    <li>Diseño e integración de paneles de administración personalizados para negocios.</li>
+                    <li>Asesoría y despliegue de proyectos en hosting.</li>
+                </ul>
+                </div><!-- End Resume Item -->
+
+                <div class="resume-item">
+                <h4>Servicios que ofrezco</h4>
+                <h5>Lo que puedo hacer por ti</h5>
+                <p><em>Si eres emprendedor, negocio o startup, puedo ayudarte a:</em></p>
+                <ul>
+                    <li>✅ Crear tu página web profesional para dar visibilidad a tu marca.</li>
+                    <li>✅ Construir una aplicación web personalizada adaptada a tus necesidades.</li>
+                    <li>✅ Optimizar tu sitio actual para hacerlo más rápido y seguro.</li>
+                    <li>✅ Brindarte soporte y mantenimiento continuo para tus sistemas.</li>
+                    <li>✅ Servicios de mantenimiento web</li>
+                </ul>
+                <p><strong>¿Quieres trabajar conmigo?</strong> <a href="#contact">Agenda una reunión aquí</a></p>
+                </div><!-- End Resume Item -->
+
+            </div>
+
+            </div>
+
+        </div>
+
+        </section><!-- /Resume Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Proyectos</h2>
+        <p>
+          En esta sección encontrarás algunos de los proyectos que he desarrollado, cada uno pensado para combinar diseño atractivo, funcionalidad y eficiencia. Mi enfoque está en crear experiencias digitales que no solo se vean bien, sino que también resuelvan necesidades reales, aportando valor tanto a los usuarios como a los clientes.
+        </p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <!--<ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active">All</li>
+            <li data-filter=".filter-landing">Landing Page</li>
+            <li data-filter=".filter-blog">Blogs</li>
+            <li data-filter=".filter-product">Product</li>
+            <li data-filter=".filter-books">Books</li>-->
+          <!--</ul> End Portfolio Filters -->
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-landing">
+              <div class="portfolio-content h-100">
+                <img src="{% static 'plantilla/assets/img/portfolio/landing-1.PNG' %}" class="img-fluid" alt="Imagen de la landing page para Guardería Grandes Exploradores">
+                <div class="portfolio-info">
+                  <h4>Landing Page 1</h4>
+                  <p>Guardería Grandes Exploradores</p>
+                  <a href="{% static 'plantilla/assets/img/portfolio/landing-1.PNG' %}" title="Landing Page 1" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="/portfolio-details?item=1" title="Ver detalles" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <!--<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-blog">
+              <div class="portfolio-content h-100">
+                <img src="{% static 'plantilla/assets/img/portfolio/product-1.jpg' %}" class="img-fluid" alt="Imagen representativa del blog 1">
+                <div class="portfolio-info">
+                  <h4>Blog 1</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="{% static 'plantilla/assets/img/portfolio/product-1.jpg' %}" title="Product 1" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="/portfolio-details?item=2" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><! End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-landing">
+              <div class="portfolio-content h-100">
+                <img src="{% static 'plantilla/assets/img/portfolio/Belleze1.PNG' %}" class="img-fluid" alt="Imagen de la landing page para Salón de belleza Belleze">
+                <div class="portfolio-info">
+                  <h4>Landing Page 2</h4>
+                  <p>Salón de belleza Belleze</p>
+                  <a href="{% static 'plantilla/assets/img/portfolio/Belleze1.PNG' %}" title="Landing Page 2" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="/portfolio-details?item=2" title="Ver detalles" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+            <h2>Servicios</h2>
+            <p>Brindo soluciones de desarrollo web que se adaptan a negocios, emprendedores y proyectos personales. Mi objetivo es garantizar que cada cliente tenga una presencia digital moderna, segura y eficiente, aportando valor desde el desarrollo hasta el mantenimiento.</p>
+        </div><!-- End Section Title -->
+
+        <div class="container">
+            <div class="row gy-4">
+
+            <!-- Django -->
+            <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
+                <div class="icon flex-shrink-0"><i class="bi bi-code-slash"></i></div>
+                <div>
+                <h4 class="title"><a href="#" class="stretched-link">Desarrollo Web con Django</a></h4>
+                <p class="description">Como desarrollador Django, construyo aplicaciones web escalables y seguras con Python. Especializado en sistemas personalizados que optimizan procesos empresariales y mejoran la eficiencia operativa.</p>
+                </div>
+            </div><!-- End Service Item -->
+
+            <!-- Responsive -->
+            <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                <div class="icon flex-shrink-0"><i class="bi bi-laptop"></i></div>
+                <div>
+                <h4 class="title"><a href="#" class="stretched-link">Sitios Responsivos</a></h4>
+                <p class="description">Diseño y maquetación de páginas web modernas con HTML, CSS, JavaScript y Bootstrap, totalmente adaptadas a móviles, tablets y computadoras para mejorar la experiencia de usuario en cualquier dispositivo.</p>
+                </div>
+            </div><!-- End Service Item -->
+
+            <!-- Mantenimiento -->
+            <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
+                <div class="icon flex-shrink-0"><i class="bi bi-wrench-adjustable"></i></div>
+                <div>
+                <h4 class="title"><a href="#" class="stretched-link">Mantenimiento Web</a></h4>
+                <p class="description">Me encargo de mantener tu sitio actualizado, solucionando errores, realizando cambios de contenido y garantizando un funcionamiento óptimo. Perfecto para clientes que quieren olvidarse de lo técnico.</p>
+                </div>
+            </div><!-- End Service Item -->
+
+            <!-- Seguridad -->
+            <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="400">
+                <div class="icon flex-shrink-0"><i class="bi bi-shield-check"></i></div>
+                <div>
+                <h4 class="title"><a href="#" class="stretched-link">Seguridad & Backups</a></h4>
+                <p class="description">Implementación de medidas de protección contra ataques, copias de seguridad periódicas y monitoreo para que tu web esté siempre disponible y tus datos se mantengan seguros.</p>
+                </div>
+            </div><!-- End Service Item -->
+
+            <!-- Optimización -->
+            <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="500">
+                <div class="icon flex-shrink-0"><i class="bi bi-graph-up-arrow"></i></div>
+                <div>
+                <h4 class="title"><a href="#" class="stretched-link">Optimización de Rendimiento</a></h4>
+                <p class="description">Mejoro la velocidad de carga y el rendimiento de tu sitio web para ofrecer una experiencia más fluida a los usuarios y lograr un mejor posicionamiento en Google y otros buscadores.</p>
+                </div>
+            </div><!-- End Service Item -->
+
+            <!-- Consultoría -->
+            <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="600">
+                <div class="icon flex-shrink-0"><i class="bi bi-people"></i></div>
+                <div>
+                <h4 class="title"><a href="#contact" class="stretched-link">Asesoría & Consultoría</a></h4>
+                <p class="description">Te ayudo a planificar la forma más efectiva de digitalizar tu negocio o lanzar tu proyecto online. Recibe orientación experta para invertir mejor tu tiempo y dinero en soluciones tecnológicas.</p>
+                </div>
+            </div><!-- End Service Item -->
+
+            </div>
+        </div>
+
+        </section><!-- /Services Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Contacto</h2>
+    <p>¿Tienes un proyecto en mente? Escríbeme directamente por WhatsApp o agenda una reunión en mi calendario. 🚀</p>
+  </div><!-- End Section Title -->
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <div class="row gy-4">
+
+      <!-- Info -->
+      <div class="col-lg-5">
+        <div class="info-wrap">
+          <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+            <i class="bi bi-geo-alt flex-shrink-0"></i>
+            <div>
+              <h3>Ubicación</h3>
+              <p>Ambato, Ecuador (Disponible remoto)</p>
+            </div>
+          </div>
+
+          <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+            <i class="bi bi-telephone flex-shrink-0"></i>
+            <div>
+              <h3>Teléfono</h3>
+              <p>+593 984 676 398</p>
+            </div>
+          </div>
+
+          <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+            <i class="bi bi-envelope flex-shrink-0"></i>
+            <div>
+              <h3>Email</h3>
+              <p>estevezjosue047@gmail.com</p>
+            </div>
+          </div>
+        </div>
+      </div><!-- End Info -->
+
+      <!-- WhatsApp + Cal.com -->
+      <div class="col-lg-7 d-flex flex-column align-items-center justify-content-center text-center" data-aos="fade-up" data-aos-delay="200">
+        
+        <!-- Texto motivador -->
+        <h2 class="mb-3">🤝 ¡Trabajemos juntos!</h2>
+        <h3 class="mb-3">Para ello da clic en agenda una reunion, es gratis</h3>
+        <br>
+
+        <!-- Contenedor de botones -->
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <!-- Botón Cal.com -->
+          <button
+              class="btn btn-primary btn-lg px-5 py-3"
+              data-cal-link="josue-jbrize/reunion-de-descubrimiento"
+              data-cal-namespace="reunion-de-descubrimiento"
+              data-cal-config='{"layout":"month_view","theme":"light"}'>
+              📅 Agenda una reunión
+          </button>
+
+          <!-- Botón WhatsApp -->
+          <a href="https://wa.me/593984676398" target="_blank" class="btn btn-success btn-lg px-5 py-3">
+              <i class="bi bi-whatsapp"></i> Escríbeme al WhatsApp
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Cal.com script -->
+  <script type="text/javascript">
+    (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+    Cal("init", "reunion-de-descubrimiento", {origin:"https://app.cal.com"});
+    Cal.ns["reunion-de-descubrimiento"]("ui", {"theme":"light","hideEventTypeDetails":false,"layout":"month_view"});
+  </script>
+
+</section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Josué Freire</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> Distributed by <a href="https://themewagon.com">ThemeWagon</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="{% static 'plantilla/assets/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/php-email-form/validate.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/aos/aos.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/typed.js/typed.umd.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/purecounter/purecounter_vanilla.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/waypoints/noframework.waypoints.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/glightbox/js/glightbox.min.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/isotope-layout/isotope.pkgd.min.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/swiper/swiper-bundle.min.js' %}"></script>
+
+  <!-- Main JS File -->
+  <script src="{% static 'plantilla/assets/js/main.js' %}"></script>
+
+  <!-- Initialize Tooltips -->
+  <script>
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+      return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+  </script>
+
+</body>
+
+</html>

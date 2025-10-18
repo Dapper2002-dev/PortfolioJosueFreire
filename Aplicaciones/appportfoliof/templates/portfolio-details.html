@@ -1,0 +1,389 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Proyectos de Desarrollo Web - Josué Freire | Portfolio Profesional</title>
+  <meta content="Explora mis proyectos de desarrollo web: landing pages para guarderías y salones de belleza. Desarrollo con Django, HTML, CSS, JavaScript y Bootstrap. Servicios freelance." name="description">
+  <meta content="proyectos desarrollo web, portfolio, landing pages, django, html, css, javascript, bootstrap, freelance, ambato, ecuador" name="keywords">
+  <meta name="author" content="Josué Freire">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="Spanish">
+  <meta name="revisit-after" content="7 days">
+  <link rel="canonical" href="https://www.josuefreire.dev/portfolio-details">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.josuefreire.dev/portfolio-details">
+  <meta property="og:title" content="Proyectos de Desarrollo Web - Josué Freire | Portfolio Profesional">
+  <meta property="og:description" content="Explora mis proyectos de desarrollo web: landing pages para guarderías y salones de belleza. Desarrollo con Django, HTML, CSS, JavaScript y Bootstrap. Servicios freelance.">
+  <meta property="og:image" content="https://www.josuefreire.dev/static/plantilla/assets/img/mifoto.jpeg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://www.josuefreire.dev/portfolio-details">
+  <meta property="twitter:title" content="Proyectos de Desarrollo Web - Josué Freire | Portfolio Profesional">
+  <meta property="twitter:description" content="Explora mis proyectos de desarrollo web: landing pages para guarderías y salones de belleza. Desarrollo con Django, HTML, CSS, JavaScript y Bootstrap. Servicios freelance.">
+  <meta property="twitter:image" content="https://www.josuefreire.dev/static/plantilla/assets/img/mifoto.jpeg">
+
+  <!-- Favicons -->
+  <link href="{% static 'plantilla/assets/img/favicon.png' %}" rel="icon">
+  <link href="{% static 'plantilla/assets/img/apple-touch-icon.png' %}" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static 'plantilla/assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static 'plantilla/assets/vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+  <link href="{% static 'plantilla/assets/vendor/aos/aos.css' %}" rel="stylesheet">
+  <link href="{% static 'plantilla/assets/vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+  <link href="{% static 'plantilla/assets/vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="{% static 'plantilla/assets/css/main.css' %}" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: iPortfolio
+  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
+  * Updated: Jun 29 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header dark-background d-flex flex-column">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="profile-img">
+      <img src="{% static 'plantilla/assets/img/my-profile-img.jpg' %}" alt="Foto de perfil de Josué Freire, desarrollador web profesional" class="img-fluid rounded-circle">
+    </div>
+
+    <a href="/inicio" class="logo d-flex align-items-center justify-content-center">
+      <!-- Uncomment the line below if you also wish to use an image logo -->
+      <!-- <img src="assets/img/logo.png" alt=""> -->
+      <h1 class="sitename">Josué Freire</h1>
+    </a>
+
+    <div class="social-links text-center">
+      <!--<a href="#" class="facebook" data-bs-toggle="tooltip" title="Facebook"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="instagram" data-bs-toggle="tooltip" title="Instagram"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="google-plus" data-bs-toggle="tooltip" title="Skype"><i class="bi bi-skype"></i></a>-->
+      <a target="_blank" href="https://github.com/Dapper2002-dev" class="github" data-bs-toggle="tooltip" title="GitHub"><i class="bi bi-github"></i></a>
+      <a target="_blank" href="https://www.linkedin.com/in/josuefreiredev/" class="linkedin" data-bs-toggle="tooltip" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="{% static 'plantilla/assets/cv/HojaDeVida.pdf' %}" download="Josue_Freire_CV.pdf" class="cv" data-bs-toggle="tooltip" title="Descargar CV"><i class="bi bi-file-earmark-pdf"></i></a>
+    </div>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="/#hero" class="active"><i class="bi bi-house navicon"></i>Inicio</a></li>
+        <li><a href="/#about"><i class="bi bi-person navicon"></i> Sobre mi</a></li>
+        <li><a href="/#resume"><i class="bi bi-file-earmark-text navicon"></i> Resumen</a></li>
+        <li><a href="/#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
+        <li><a href="/#services"><i class="bi bi-hdd-stack navicon"></i> Servicios</a></li>
+        <!--<li class="dropdown"><a href="#"><i class="bi bi-menu-button navicon"></i> <span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <ul>
+            <li><a href="#">Dropdown 1</a></li>
+            <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="#">Deep Dropdown 1</a></li>
+                <li><a href="#">Deep Dropdown 2</a></li>
+                <li><a href="#">Deep Dropdown 3</a></li>
+                <li><a href="#">Deep Dropdown 4</a></li>
+                <li><a href="#">Deep Dropdown 5</a></li>
+              </ul>
+            </li>
+            <li><a href="#">Dropdown 2</a></li>
+            <li><a href="#">Dropdown 3</a></li>
+            <li><a href="#">Dropdown 4</a></li>
+          </ul>
+        </li> -->
+        <li><a href="#contact"><i class="bi bi-envelope navicon"></i>Contacto</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title dark-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">Detalles del Portfolio</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li class="current">Detalles del Portafolio</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Portfolio Details Section -->
+    <section id="portfolio-details-1" class="portfolio-item-section portfolio-details section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-8">
+            <div class="portfolio-details-slider swiper init-swiper">
+
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 600,
+                  "autoplay": {
+                    "delay": 5000
+                  },
+                  "slidesPerView": "auto",
+                  "pagination": {
+                    "el": ".swiper-pagination",
+                    "type": "bullets",
+                    "clickable": true
+                  }
+                }
+              </script>
+
+              <div class="swiper-wrapper align-items-center">
+
+                <div class="swiper-slide">
+                  <img src="{% static 'plantilla/assets/img/portfolio/landing-1.PNG' %}" alt="Captura de pantalla de la landing page de Guardería Grandes Exploradores mostrando la sección principal">
+                </div>
+
+                <div class="swiper-slide">
+                  <img src="{% static 'plantilla/assets/img/portfolio/landing-2.PNG' %}" alt="Vista de la sección de servicios de la guardería Grandes Exploradores">
+                </div>
+
+                <div class="swiper-slide">
+                  <img src="{% static 'plantilla/assets/img/portfolio/landing-3.PNG' %}" alt="Sección de contacto y formulario de la landing page de la guardería">
+                </div>
+
+                <div class="swiper-slide">
+                  <img src="{% static 'plantilla/assets/img/portfolio/landing-4.PNG' %}" alt="Vista móvil responsiva de la landing page de Guardería Grandes Exploradores">
+                </div>
+
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
+              <h3>Información del proyecto</h3>
+              <ul>
+                <li><strong>Categoria</strong>: Landing Page</li>
+                <li><strong>Cliente</strong>: Guarderia Grandes Exploradores</li>
+                <li><strong>Fecha del Proyecto</strong>: 20 de Agosto, 2025</li>
+                <li><strong>Project URL</strong>: <a href="https://grandesexploradores.pythonanywhere.com/" target="_blank"> Visita el sitio</a></li>
+              </ul>
+            </div>
+            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
+              <h2>Landing Page para Guarderia Grandes Exploradores</h2>
+              <p>
+                Esta herramienta digital no solo ha servido como una vitrina virtual para sus servicios de cuidado infantil, sino que también ha optimizado la captación de nuevas familias. Gracias a un diseño intuitivo y contenido enfocado en los beneficios educativos y el ambiente seguro que ofrecen, la landing page ha logrado comunicar eficazmente su propuesta de valor, generando mayor confianza y facilitando el proceso de inscripción para los padres interesados.
+              </p>
+            </div>
+          </div>
+          
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Details Section -->
+
+    <!-- Portfolio Details Section -->
+    <section id="portfolio-details-2" class="portfolio-item-section portfolio-details section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-8">
+            <div class="portfolio-details-slider swiper init-swiper">
+
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 600,
+                  "autoplay": {
+                    "delay": 5000
+                  },
+                  "slidesPerView": "auto",
+                  "pagination": {
+                    "el": ".swiper-pagination",
+                    "type": "bullets",
+                    "clickable": true
+                  }
+                }
+              </script>
+
+              <div class="swiper-wrapper align-items-center">
+
+                <div class="swiper-slide">
+                  <img src="{% static 'plantilla/assets/img/portfolio/Belleze1.PNG' %}" alt="Captura de pantalla de la landing page del salón de belleza Belleze mostrando la sección principal">
+                </div>
+
+                <div class="swiper-slide">
+                  <img src="{% static 'plantilla/assets/img/portfolio/Belleze2.PNG' %}" alt="Vista de la sección de servicios del salón de belleza Belleze">
+                </div>
+
+                <div class="swiper-slide">
+                  <img src="{% static 'plantilla/assets/img/portfolio/Belleze3.PNG' %}" alt="Sección de galería y testimonios del salón de belleza Belleze">
+                </div>
+
+                <div class="swiper-slide">
+                  <img src="{% static 'plantilla/assets/img/portfolio/Belleze4.PNG' %}" alt="Vista móvil responsiva de la landing page del salón de belleza Belleze">
+                </div>
+
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
+              <h3>Información del proyecto</h3>
+              <ul>
+                <li><strong>Categoria</strong>: Landing Page</li>
+                <li><strong>Cliente</strong>: Salón de belleza Belleze</li>
+                <li><strong>Fecha del Proyecto</strong>: 10 de Septiembre, 2025</li>
+                <li><strong>Project URL</strong>: <a href="https://belleze.pythonanywhere.com/">Visita el sitio</a></li>
+              </ul>
+            </div>
+            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
+              <h2>Landing Page para Salón de belleza Belleze</h2>
+              <p>
+                Esta herramienta digital estableció a Belleze en Ambato como un referente en belleza. La landing page, con un diseño intuitivo y responsive, transformó la captación de clientas al comunicar eficazmente la propuesta de valor integral del salón (desde corte y maquillaje hasta cuidado de la piel). El resultado directo fue una mayor confianza y la optimización del proceso de citas, impulsando el crecimiento del negocio.
+              </p>
+            </div>
+          </div>
+          
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Details Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">iPortfolio</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> Distributed by <a href="https://themewagon.com">ThemeWagon</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="{% static 'plantilla/assets/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/php-email-form/validate.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/aos/aos.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/typed.js/typed.umd.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/purecounter/purecounter_vanilla.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/waypoints/noframework.waypoints.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/glightbox/js/glightbox.min.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/isotope-layout/isotope.pkgd.min.js' %}"></script>
+  <script src="{% static 'plantilla/assets/vendor/swiper/swiper-bundle.min.js' %}"></script>
+
+  <!-- Main JS File -->
+  <script src="{% static 'plantilla/assets/js/main.js' %}"></script>
+
+  <!-- Initialize Tooltips -->
+  <script>
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+      return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+  </script>
+
+  <!-- Schema Markup for Projects -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Proyectos de Desarrollo Web",
+    "description": "Portfolio de proyectos de desarrollo web realizados por Josué Freire",
+    "author": {
+      "@type": "Person",
+      "name": "Josué Freire",
+      "url": "https://www.josuefreire.dev"
+    },
+    "itemListElement": [
+      {
+        "@type": "CreativeWork",
+        "name": "Landing Page para Guardería Grandes Exploradores",
+        "description": "Landing page desarrollada para la guardería Grandes Exploradores, optimizando la captación de nuevas familias con diseño intuitivo y contenido enfocado en beneficios educativos.",
+        "url": "https://grandesexploradores.pythonanywhere.com/",
+        "datePublished": "2025-08-20",
+        "genre": "Landing Page",
+        "creator": {
+          "@type": "Person",
+          "name": "Josué Freire"
+        },
+        "programmingLanguage": ["Django", "HTML", "CSS", "JavaScript", "Bootstrap"]
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Landing Page para Salón de belleza Belleze",
+        "description": "Landing page para el salón de belleza Belleze en Ambato, transformando la captación de clientas con diseño responsive y propuesta de valor integral.",
+        "url": "https://belleze.pythonanywhere.com/",
+        "datePublished": "2025-09-10",
+        "genre": "Landing Page",
+        "creator": {
+          "@type": "Person",
+          "name": "Josué Freire"
+        },
+        "programmingLanguage": ["Django", "HTML", "CSS", "JavaScript", "Bootstrap"]
+      }
+    ]
+  }
+  </script>
+
+  <script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Obtener el parámetro 'item' de la URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const itemId = urlParams.get('item') || '1'; // Por defecto mostrar item 1
+    
+    // Ocultar todas las secciones
+    const sections = document.querySelectorAll('.portfolio-item-section');
+    sections.forEach(section => {
+        section.style.display = 'none';
+    });
+    
+    // Mostrar la sección correspondiente
+    const targetSection = document.getElementById(`portfolio-details-${itemId}`);
+    if (targetSection) {
+        targetSection.style.display = 'block';
+    }
+});
+</script>
+
+</body>
+
+</html>
